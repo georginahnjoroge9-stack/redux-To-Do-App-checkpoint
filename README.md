@@ -1,70 +1,98 @@
-# Getting Started with Create React App
+# 📝 Redux ToDo Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a simple ToDo Application built with **React** and **Redux** to manage global state.  
+It allows users to add, edit, mark as done, and filter tasks.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🎯 Project Objective
 
-### `npm start`
+The goal of this checkpoint was to:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Create a ToDo app using **Redux for state management**
+- Implement multiple components
+- Allow users to:
+  - Add a new task
+  - Edit a task
+  - Mark a task as done/not done
+  - Filter tasks based on status
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🚀 Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+✅ Add a new task  
+✅ Edit existing tasks  
+✅ Mark tasks as done / not done  
+✅ Filter tasks (All / Done / Not Done)  
+✅ Global state managed using Redux
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🧱 Components Structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+The application is divided into the following components:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 1. AddTask
 
-### `npm run eject`
+- Contains an input field and button
+- Dispatches action to add a new task
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 2. ListTask
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Displays all tasks
+- Includes filter buttons
+- Reads tasks from Redux store
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 3. Task
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- Displays single task
+- Allows:
+  - Editing description
+  - Toggling done status
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🗂 Task Object Structure
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Each task contains:
 
-### Code Splitting
+```js
+{
+  id: number,
+  description: string,
+  isDone: boolean
+}
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
+Technologies Used
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+React
 
-### Making a Progressive Web App
+Redux
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+React-Redux
 
-### Advanced Configuration
+JavaScript (ES6+)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+CSS
+```
 
-### Deployment
+src
+│
+├── components
+│ ├── AddTask.js
+│ ├── ListTask.js
+│ └── Task.js
+│
+├── redux
+│ ├── actions.js
+│ ├── reducer.js
+│ └── store.js
+│
+├── App.js
+└── index.js
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Author
+Name:Georgina Anne
+Email:georginahnjoroge9@gmail.com
